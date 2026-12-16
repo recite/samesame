@@ -20,10 +20,10 @@ Four interpretations have support from all cited sources, one has support from s
 
 ## Reproduce the report
 
-From the repository root, run with Python 3.9+ and Poppler. The first argument points to the local PDFs in quota_spending. The second supplies the saved JSON Lines export from Anekanta. The HTML includes publisher or author links and labels page numbers for the reviewed local copies.
+From the repository root, run with Python 3.9+ and Poppler. The first argument points to a directory containing the exact PDF versions listed in [sources.json](sources.json). The papers are excluded from Git. Replace the example path with your local directory. The second supplies the saved JSON Lines export from Anekanta. The HTML includes publisher or author links and labels page numbers for the reviewed local copies.
 
 ```sh
-python3 pilot/review.py ../../in-rolls/quota_spending/lit/papers \
+python3 pilot/review.py ../../in-rolls/quota_spending_review/lit/papers \
   --anekanta ../anekanta/testout/quota-spending.jsonl \
   --reviewed ../anekanta/schema/examples/beaman-water.json
 ```
